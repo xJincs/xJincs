@@ -1,7 +1,7 @@
 - 👋 Hi, I’m @xJincs
 - 👀 I’m interested in Python and C++
 - 🌱 I’m currently learning Python
-- 💞️ I’m looking to collaborate on microcontrollers and programming
+- 💞️ I’m interested in microcontrollers and programming
 - 📫 How to reach me via email
 
 <!---
